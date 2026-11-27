@@ -141,7 +141,7 @@ if (calendarGrid) {
         document.querySelectorAll('.time-slots button.selected').forEach((item) => item.classList.remove('selected'));
         slot.classList.add('selected');
         bookingSubmit.classList.remove('disabled');
-        bookingSubmit.href = `mailto:attobratmockeybrice@gmail.com?subject=Rendez-vous%20du%20${day}%20${monthNames[calendarMonth]}%20${calendarYear}%20%C3%A0%20${time}`;
+        bookingSubmit.href = `mailto:attobratmockeybrice@gmail.com?subject=Entretien%20le%20${day}%20${monthNames[calendarMonth]}%20${calendarYear}%20%C3%A0%20${time}`;
       });
       timeSlots.append(slot);
     });
